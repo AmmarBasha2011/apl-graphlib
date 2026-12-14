@@ -1,0 +1,20 @@
+{
+  "name": "graphlib",
+  "package": "graphlib",
+  "version": "1.0.0",
+  "title": "مكتبة graphlib للغة APL",
+  "description": "مكتبة graphlib للغة APL. كلمات عربية للغة APL تلف حزمة graphlib.",
+  "entry": "graphlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graphlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graphlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graphlib"
+}
